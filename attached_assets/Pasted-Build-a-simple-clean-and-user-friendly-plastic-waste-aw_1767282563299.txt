@@ -1,0 +1,138 @@
+Build a simple, clean, and user-friendly plastic waste awareness website named “Know Your Plastic”.
+
+🎯 Goal
+
+The goal of this website is to bridge the knowledge gap around plastic waste by providing immediate, verifiable, and easy-to-understand information about:
+
+Different types of plastics
+
+Correct disposal methods for common plastic products
+
+Local recycling and collection infrastructure
+
+The website should be suitable for students, households, and first-time learners, with minimal text, clear visuals, and mobile-friendly design.
+
+🧱 Website Structure & Pages
+1. Home Page
+
+Clean hero section with the title “Know Your Plastic”
+
+Subtitle: “Understand. Dispose Right. Reduce Plastic Pollution.”
+
+Brief description of the purpose of the website
+
+Simple navigation to main sections
+
+2. Plastic Awareness Section (FAQ-Style Layout)
+
+Inspired by an illustrated FAQ grid, divided into four clear sections:
+
+Section 1: Getting the Basics Right
+
+What is plastic?
+
+Why plastic segregation matters
+
+Introduction to plastic waste problems
+
+Section 2: Types of Plastics
+
+Explain plastic types using recycling codes (1–7)
+
+For each plastic type include:
+
+Name (e.g., PET, HDPE, PVC, etc.)
+
+Common products made from it
+
+Recyclability status
+
+Disposal instructions
+
+Section 3: Good to Know
+
+Short myth-busting explanations
+
+Common questions like:
+
+Why should bottles be crushed?
+
+Are paper straws better than plastic?
+
+What happens to plastic after recycling?
+
+Section 4: What Can I Do?
+
+Simple, actionable tips:
+
+Reduce, reuse, recycle correctly
+
+Avoid single-use plastics
+
+Choose better alternatives
+
+3. Product Disposal Guide
+
+A searchable list or dropdown of common plastic products (bottles, wrappers, containers, straws, etc.)
+
+On selection, show:
+
+Plastic type used
+
+Whether it is recyclable
+
+Step-by-step disposal method
+
+4. Map-Based Collection Centre Locator
+
+Interactive map using a free map API (like OpenStreetMap or Google Maps)
+
+Ability to locate nearby plastic waste collection or recycling centres
+
+Basic location input (city or current location)
+
+5. Short Learning Modules
+
+Small, digestible lessons (cards or accordion style)
+
+Topics like:
+
+How recycling works
+
+What happens to plastic waste
+
+Why segregation at source is important
+
+🎨 Design & UX Requirements
+
+Simple pastel color palette (eco-friendly look)
+
+Card-based layout
+
+FAQ / accordion style content
+
+Icons and illustrations instead of heavy text
+
+Fully responsive (mobile-first)
+
+🛠 Tech Stack
+
+Frontend: HTML, CSS, JavaScript
+
+Optional framework: React
+
+Use clean, commented code
+
+No authentication required
+
+📌 Extra Notes
+
+Keep the language simple and educational
+
+Avoid clutter and long paragraphs
+
+Make it suitable for a college project or awareness campaign
+
+Add placeholder data where real data is unavailable
+
+Generate the complete project with folder structure, files, and readable code.
