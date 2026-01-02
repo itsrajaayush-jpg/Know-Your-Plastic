@@ -96,7 +96,10 @@ async function seedDatabase() {
   const centres = [
     { name: "City Recycling Center", address: "123 Green St", city: "Metropolis", latitude: 40.7128, longitude: -74.0060, type: "Recycling Centre" },
     { name: "Community Drop-off", address: "456 Eco Lane", city: "Metropolis", latitude: 40.7580, longitude: -73.9855, type: "Collection Point" },
-    { name: "Westside Recovery", address: "789 Waste Way", city: "Gotham", latitude: 34.0522, longitude: -118.2437, type: "Recycling Centre" }
+    { name: "Westside Recovery", address: "789 Waste Way", city: "Gotham", latitude: 34.0522, longitude: -118.2437, type: "Recycling Centre" },
+    { name: "Bengaluru Recycling Hub", address: "MG Road", city: "Bengaluru", latitude: 12.9716, longitude: 77.5946, type: "Recycling Centre" },
+    { name: "Indiranagar Collection Point", address: "100 Feet Rd", city: "Bengaluru", latitude: 12.9784, longitude: 77.6408, type: "Collection Point" },
+    { name: "Jayanagar Waste Recovery", address: "4th Block", city: "Bengaluru", latitude: 12.9298, longitude: 77.5809, type: "Recycling Centre" }
   ];
 
   for (const c of centres) {

@@ -28,10 +28,10 @@ export function RecyclingMap() {
     );
   }
 
-  // Default to first centre or Metropolis
-  const center: [number, number] = centres?.[0] 
-    ? [centres[0].latitude, centres[0].longitude] 
-    : [40.7128, -74.0060];
+  // Default to first centre or Bengaluru
+  const center: [number, number] = centres?.find(c => c.city === "Bengaluru")
+    ? [centres.find(c => c.city === "Bengaluru")!.latitude, centres.find(c => c.city === "Bengaluru")!.longitude]
+    : [12.9716, 77.5946];
 
   return (
     <Card className="overflow-hidden border-2 border-green-100 shadow-md">
