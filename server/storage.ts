@@ -1,7 +1,7 @@
 import { db } from "./db";
 import {
-  plasticTypes, products, collectionCentres, modules,
-  type PlasticType, type Product, type CollectionCentre, type Module
+  plasticTypes, products, collectionCentres, modules, successStories,
+  type PlasticType, type Product, type CollectionCentre, type Module, type SuccessStory, type InsertSuccessStory
 } from "@shared/schema";
 import { eq, ilike } from "drizzle-orm";
 
@@ -22,9 +22,14 @@ export interface IStorage {
   // Modules
   getModules(): Promise<Module[]>;
   createModule(module: typeof modules.$inferInsert): Promise<Module>;
+
+  // Success Stories
+  getSuccessStories(): Promise<SuccessStory[]>;
+  createSuccessStory(story: InsertSuccessStory): Promise<SuccessStory>;
 }
 
 export class DatabaseStorage implements IStorage {
+  // ... existing methods ...
   async getPlasticTypes(): Promise<PlasticType[]> {
     return await db.select().from(plasticTypes).orderBy(plasticTypes.code);
   }
@@ -52,7 +57,6 @@ export class DatabaseStorage implements IStorage {
     .leftJoin(plasticTypes, eq(products.plasticTypeId, plasticTypes.id));
 
     if (search) {
-      // Simple case-insensitive search
       return await query.where(ilike(products.name, `%${search}%`));
     }
     return await query;
@@ -83,6 +87,15 @@ export class DatabaseStorage implements IStorage {
   async createModule(module: typeof modules.$inferInsert): Promise<Module> {
     const [newModule] = await db.insert(modules).values(module).returning();
     return newModule;
+  }
+
+  async getSuccessStories(): Promise<SuccessStory[]> {
+    return await db.select().from(successStories);
+  }
+
+  async createSuccessStory(story: InsertSuccessStory): Promise<SuccessStory> {
+    const [newStory] = await db.insert(successStories).values(story).returning();
+    return newStory;
   }
 }
 

@@ -40,6 +40,17 @@ export async function registerRoutes(
     res.json(result);
   });
 
+  // Success Stories
+  app.get("/api/success-stories", async (_req, res) => {
+    const result = await storage.getSuccessStories();
+    res.json(result);
+  });
+
+  app.post("/api/success-stories", async (req, res) => {
+    const result = await storage.createSuccessStory(req.body);
+    res.json(result);
+  });
+
   // Seed Data
   await seedDatabase();
 

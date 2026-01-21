@@ -7,6 +7,7 @@ import Home from "@/pages/Home";
 import DisposalGuide from "@/pages/DisposalGuide";
 import MapPage from "@/pages/MapPage";
 import LearnPage from "@/pages/LearnPage";
+import SuccessStories from "@/pages/SuccessStories";
 import NotFound from "@/pages/not-found";
 
 function Router() {
@@ -16,6 +17,7 @@ function Router() {
       <Route path="/disposal" component={DisposalGuide} />
       <Route path="/map" component={MapPage} />
       <Route path="/learn" component={LearnPage} />
+      <Route path="/stories" component={SuccessStories} />
       <Route component={NotFound} />
     </Switch>
   );

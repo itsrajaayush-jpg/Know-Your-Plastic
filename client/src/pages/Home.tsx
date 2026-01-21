@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { ArrowRight, Recycle, Leaf, Globe, Search } from "lucide-react";
+import { ArrowRight, Recycle, Leaf, Globe, Search, MessageSquare } from "lucide-react";
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 
@@ -120,6 +120,26 @@ export default function Home() {
               </Link>
             </motion.div>
 
+            <Link href="/stories">
+              <motion.div 
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ delay: 0.4 }}
+                className="p-8 rounded-3xl bg-purple-50/50 border border-purple-100 hover:border-purple-200 hover:shadow-lg hover:shadow-purple-100/50 transition-all duration-300 cursor-pointer"
+              >
+                <div className="w-14 h-14 rounded-2xl bg-white flex items-center justify-center mb-6 shadow-sm border border-purple-100">
+                  <MessageSquare className="w-7 h-7 text-purple-600" />
+                </div>
+                <h3 className="text-2xl font-bold text-foreground mb-3">Success Stories</h3>
+                <p className="text-muted-foreground mb-6">
+                  See how others are making a difference and share your own journey towards a cleaner planet.
+                </p>
+                <span className="text-purple-700 font-bold flex items-center gap-1 group hover:gap-2 transition-all">
+                  Read Stories <ArrowRight className="w-4 h-4" />
+                </span>
+              </motion.div>
+            </Link>
           </div>
         </div>
       </section>

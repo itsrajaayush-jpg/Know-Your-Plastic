@@ -44,14 +44,25 @@ export const modules = pgTable("modules", {
   order: integer("order").notNull(),
 });
 
+// Section 6: Success Stories
+export const successStories = pgTable("success_stories", {
+  id: serial("id").primaryKey(),
+  userName: text("user_name").notNull(),
+  story: text("story").notNull(),
+  rating: integer("rating").notNull().default(5),
+});
+
 // === SCHEMAS ===
 export const insertPlasticTypeSchema = createInsertSchema(plasticTypes);
 export const insertProductSchema = createInsertSchema(products);
 export const insertCollectionCentreSchema = createInsertSchema(collectionCentres);
 export const insertModuleSchema = createInsertSchema(modules);
+export const insertSuccessStorySchema = createInsertSchema(successStories);
 
 // === TYPES ===
 export type PlasticType = typeof plasticTypes.$inferSelect;
 export type Product = typeof products.$inferSelect;
 export type CollectionCentre = typeof collectionCentres.$inferSelect;
 export type Module = typeof modules.$inferSelect;
+export type SuccessStory = typeof successStories.$inferSelect;
+export type InsertSuccessStory = z.infer<typeof insertSuccessStorySchema>;
